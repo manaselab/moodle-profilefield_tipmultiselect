@@ -43,6 +43,11 @@ class profile_define_tipmultiselect extends profile_define_base {
      * @return void
      */
     public function define_form_specific($form) {
+        // This field type has no default value, but profile_save_field()
+        // reads $data->defaultdata unconditionally: always submit it empty.
+        $form->addElement('hidden', 'defaultdata', '');
+        $form->setType('defaultdata', PARAM_RAW);
+
         $categories = api::get_categories();
         $form->addElement(
             'select',

@@ -2,6 +2,18 @@
 
 All notable changes to this plugin are documented here.
 
+## 0.1.1 — 2026-08-18 (`2026081800`)
+
+Patch release.
+
+### Fixed
+
+- **Creating a field of this type no longer emits a PHP warning** — the
+  field definition form did not submit a default value and Moodle core
+  reads it unconditionally (`Undefined property: stdClass::$defaultdata`);
+  the form now always submits it empty. Under Behat the warning aborted
+  the creation dialog.
+
 ## 0.1.0 — 2026-08-12 (`2026081200`)
 
 Initial release: multiselect user profile field fed by the shared options

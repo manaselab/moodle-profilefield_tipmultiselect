@@ -25,10 +25,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'profilefield_tipmultiselect';
-$plugin->version = 2026081200;
+$plugin->version = 2026081800;
 $plugin->requires = 2024100700; // Moodle 4.5.
 $plugin->maturity = MATURITY_ALPHA;
-$plugin->release = '0.1.0';
+$plugin->release = '0.1.1';
 $plugin->dependencies = [
     'local_tipmultiselect' => 2026081200,
 ];
